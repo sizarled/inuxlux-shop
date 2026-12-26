@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#12161a">
+<meta name="robots" content="noindex">
+<title>شكراً! تم استلام طلبك | INUXLUX</title>
+<meta name="description" content="شكراً على طلبك من INUXLUX. غادي نتواصلو معاك للتأكيد، والدفع عند الاستلام.">
+<link rel="icon" href="assets/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<script>
+/* ============================================================
+   SITE CONFIG — نفس إعدادات الصفحة الرئيسية
+   ============================================================ */
+window.SITE_CONFIG = {
+  gaId: 'G-1YG96V2SDC',   // Google Analytics 4 Measurement ID
+  clarityId: 'zy73iw7ana', // Microsoft Clarity Project ID
+  metaPixelId: '1508761197881401', // Meta (Facebook) Pixel — INUXLUX Pixel
+  googleScriptUrl: 'https://script.google.com/macros/s/AKfycbzfshjyLp1aXAnu7961EFArh7wDgGJ8rSDu8oYbgEAa93vZAtYV0-SgyfgcUXT-1RP7/exec', // Google Apps Script
+  ordersWebhookUrl: '',
+  whatsappNumber: '212638710661'
+};
+(function(){
+  var cfg = window.SITE_CONFIG;
+  if(cfg.gaId){
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = function(){ window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', cfg.gaId);
+    var s = document.createElement('script');
+    s.async = true;
+    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(cfg.gaId);
+    document.head.appendChild(s);
+  }
+  if(cfg.clarityId){
+    (function(c,l,a,r,i){
+      c[a] = c[a] || function(){ (c[a].q = c[a].q || []).push(arguments); };
+      var t = l.createElement(r); t.async = 1;
+      t.src = 'https://www.clarity.ms/tag/' + i;
+      var y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+    })(window, document, 'clarity', 'script', cfg.clarityId);
+  }
+  if(cfg.metaPixelId){
+    !function(f,b,e,v,n,t,s){
+      if(f.fbq) return;
+      n=f.fbq=function(){ n.callMethod ? n.callMethod.apply(n,arguments) : n.queue.push(arguments); };
+      if(!f._fbq) f._fbq=n;
+      n.push=n; n.loaded=true; n.version='2.0'; n.queue=[];
+      t=b.createElement(e); t.async=true; t.src=v;
+      s=b.getElementsByTagName(e)[0]; s.parentNode.insertBefore(t,s);
+    }(window, document, 'script', 'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', cfg.metaPixelId);
+    fbq('track', 'PageView');
+  }
+})();
+</script>
+<style>
+:root{
+  --dark:#12161a; --dark2:#1b2129; --dark3:#232b34;
+  --orange:#e0681e; --orange2:#f5842f; --orange-soft:#fff1e6;
+  --green:#1faf54; --green-d:#128a43;
+  --bg:#f4f5f6; --card:#ffffff; --ink:#1c232b; --muted:#5f6b77; --line:#e3e8ec;
+  --radius:20px; --shadow:0 18px 45px rgba(18,22,26,.12);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--orange) #161c22}
+::-webkit-scrollbar{width:11px;height:11px}
+::-webkit-scrollbar-track{background:#161c22}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--orange2),var(--orange));border-radius:99px;border:2px solid #161c22}
+body{font-family:'Cairo','Tajawal','Segoe UI',system-ui,-apple-system,'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;overflow-x:hidden}
+.emoji{font-family:'Apple Color Emoji','Segoe UI Emoji','Noto Color Emoji',sans-serif;font-style:normal}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(820px,92%);margin-inline:auto}
+
+/* header */
+.topbar{background:linear-gradient(120deg,var(--dark),var(--dark2));color:#fff;padding:14px 0;position:sticky;top:0;z-index:10;box-shadow:0 8px 24px rgba(18,22,26,.25)}
+.topbar-in{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:inline-flex;align-items:center;gap:11px;font-weight:900;font-size:1.25rem;letter-spacing:1px;color:#fff}
+.brand img{width:42px;height:42px;border-radius:12px;object-fit:cover;border:1.5px solid rgba(255,255,255,.25)}
+.home-link{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#fff;font-weight:800;font-size:.9rem;padding:8px 16px;border-radius:999px;transition:.2s}
+.home-link:hover{background:var(--orange);border-color:var(--orange)}
+.home-link svg{width:17px;height:17px}
+
+/* thanks card */
+.thanks-card{background:var(--card);border:1px solid var(--line);border-radius:26px;box-shadow:var(--shadow);margin:34px auto 0;padding:clamp(26px,5vw,48px);text-align:center;position:relative;overflow:hidden}
+.thanks-card::before{content:'';position:absolute;inset:0 0 auto 0;height:6px;background:linear-gradient(90deg,var(--orange),var(--orange2),var(--orange))}
+.check-wrap{display:grid;place-items:center;margin-bottom:6px}
+.check-svg{width:96px;height:96px}
+.check-circle{stroke:var(--green);stroke-width:3;stroke-dasharray:151;stroke-dashoffset:151;animation:draw .7s ease forwards}
+.check-mark{stroke:var(--green);stroke-width:4.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:40;stroke-dashoffset:40;animation:draw .45s .5s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+@media(prefers-reduced-motion:reduce){.check-circle,.check-mark{animation:none;stroke-dashoffset:0}}
+.badge{display:inline-flex;align-items:center;gap:7px;background:#e8f6ee;color:#12703c;border:1px solid #bfe6cd;font-weight:900;font-size:.85rem;padding:6px 16px;border-radius:999px;margin-top:8px}
+.badge.warn{background:#fff4e5;color:#8a4b12;border-color:#ffd9ae}
+h1{font-size:clamp(1.65rem,4.4vw,2.4rem);font-weight:900;line-height:1.35;margin:14px 0 8px}
+h1 .hl{color:var(--orange)}
+.lead{color:var(--muted);font-size:clamp(1rem,2.4vw,1.12rem);max-width:560px;margin-inline:auto}
+.lead b{color:var(--ink)}
+
+.order-id-box{margin:26px auto 0;max-width:520px;background:var(--orange-soft);border:1.5px dashed var(--orange);border-radius:18px;padding:18px 20px}
+.oid-label{display:block;font-weight:800;color:var(--muted);font-size:.9rem}
+.oid-row{display:flex;align-items:center;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:2px}
+#orderIdVal{font-size:clamp(1.7rem,6vw,2.3rem);font-weight:900;color:var(--dark);letter-spacing:2px;line-height:1.3}
+.copy-btn{background:var(--dark);color:#fff;border:none;cursor:pointer;font-family:inherit;font-weight:800;font-size:.85rem;padding:8px 16px;border-radius:999px;transition:.2s}
+.copy-btn:hover{background:var(--orange)}
+.copy-btn.copied{background:var(--green-d)}
+.oid-note{color:var(--muted);font-size:.9rem;font-weight:700;margin-top:8px}
+
+.summary{max-width:520px;margin:26px auto 0;text-align:right;background:#fbfcfd;border:1px solid var(--line);border-radius:18px;padding:8px 20px}
+.srow{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:1rem}
+.srow:last-child{border-bottom:none}
+.srow span{color:var(--muted);font-weight:700}
+.srow b{font-weight:800;text-align:left}
+.srow.total-row{font-size:1.15rem}
+.srow.total-row b{color:var(--orange);font-size:1.3rem;font-weight:900}
+
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font-family:inherit;font-weight:900;font-size:1rem;padding:14px 26px;border-radius:14px;cursor:pointer;border:1.5px solid transparent;transition:.2s;line-height:1.4}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-wa{background:var(--green);color:#fff;box-shadow:0 10px 22px rgba(31,175,84,.35)}
+.btn-wa:hover{background:var(--green-d);transform:translateY(-2px)}
+.btn-orange{background:linear-gradient(135deg,var(--orange2),var(--orange));color:#fff;box-shadow:0 10px 22px rgba(224,104,30,.35)}
+.btn-orange:hover{transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:#cfd8df;color:var(--ink)}
+.btn-ghost:hover{border-color:var(--orange);color:var(--orange)}
+.fallback-note{max-width:520px;margin:16px auto 0;background:#fff4e5;color:#8a4b12;border:1px solid #ffd9ae;border-radius:12px;padding:11px 16px;font-size:.9rem;font-weight:700}
+
+/* steps */
+.next-steps{margin-top:34px;text-align:center}
+.next-steps h2{font-size:clamp(1.4rem,3.4vw,1.9rem);font-weight:900;margin-bottom:18px}
+.next-steps h2 .hl{color:var(--orange)}
+.steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.step-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px 18px;text-align:center;box-shadow:0 8px 22px rgba(18,22,26,.06)}
+.step-ico{width:56px;height:56px;margin:0 auto 12px;border-radius:50%;background:var(--orange-soft);border:1px solid #ffd9bd;display:grid;place-items:center;color:var(--orange)}
+.step-ico svg{width:26px;height:26px}
+.step-card h3{font-size:1.08rem;font-weight:900;margin-bottom:5px}
+.step-card p{color:var(--muted);font-size:.92rem;font-weight:600}
+.step-num{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--orange);color:#fff;font-size:.85rem;font-weight:900;margin-bottom:10px}
+
+.trust-strip{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:30px auto 6px}
+.trust-strip span{background:var(--dark);color:#fff;font-weight:800;font-size:.85rem;padding:8px 16px;border-radius:999px}
+.trust-strip span i{color:var(--orange2);font-style:normal}
+
+footer{margin-top:38px;background:var(--dark);color:#c7d0d9;text-align:center;padding:24px 16px;font-size:.92rem;font-weight:700}
+footer a{color:#fff;font-weight:800}
+footer a:hover{color:var(--orange2)}
+
+@media(max-width:760px){
+  .steps-grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .ctas .btn{width:100%}
+  .summary{text-align:right}
+  .brand span{display:none}
+}
+</style>
+</head>
+<body>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1508761197881401&ev=PageView&noscript=1"/></noscript>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <a class="brand" href="index.html"><img src="assets/logo.jpg" alt="INUXLUX"><span>INUXLUX</span></a>
+    <a class="home-link" href="index.html">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 3l9 8h-3v9h-5v-6H11v6H6v-9H3z"/></svg>
+      الصفحة الرئيسية
+    </a>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="thanks-card">
+    <div class="check-wrap" aria-hidden="true">
+      <svg class="check-svg" viewBox="0 0 52 52">
+        <circle class="check-circle" cx="26" cy="26" r="24" fill="none"/>
+        <path class="check-mark" fill="none" d="M14.5 27.5l8 8L38 19.5"/>
+      </svg>
+    </div>
+
+    <span class="badge" id="statusBadge">✓ تم استلام الطلب بنجاح</span>
+    <h1 id="thanksTitle">شكراً ليك! <span class="hl">توصلنا بطلبك</span></h1>
+    <p class="lead" id="thanksText">غادي نعيطو ليك فأقرب وقت باش نأكدو الطلب قبل الإرسال. <b>الدفع عند الاستلام</b> — خلص غير ملي توصلك الطلبية.</p>
+
+    <div class="order-id-box" id="orderIdBox">
+      <span class="oid-label">رقم الطلب ديالك</span>
+      <div class="oid-row">
+        <strong id="orderIdVal" dir="ltr">ID-XXXXXXX</strong>
+        <button class="copy-btn" id="copyBtn" type="button">نسخ الرقم</button>
+      </div>
+      <p class="oid-note">احتفظ بهاد الرقم مزيان — غادي تحتاجو باش تقيّم الطلبية ديالك بعد ما توصلك أو ترفضها ⭐</p>
+    </div>
+
+    <div class="summary" id="summaryBox">
+      <div class="srow" id="rowProduct"><span>المنتج</span><b id="sumProduct">—</b></div>
+      <div class="srow" id="rowQty"><span>الكمية</span><b id="sumQty">—</b></div>
+      <div class="srow" id="rowCity"><span>المدينة</span><b id="sumCity">—</b></div>
+      <div class="srow" id="rowPhone" style="display:none"><span>الهاتف</span><b id="sumPhone" dir="ltr">—</b></div>
+      <div class="srow" id="rowDiscount" style="display:none"><span>التخفيض</span><b id="sumDiscount">—</b></div>
+      <div class="srow" id="rowAdj" style="display:none"><span>تعديل التوصيل</span><b id="sumAdj">—</b></div>
+      <div class="srow total-row" id="rowTotal"><span>المجموع عند الاستلام</span><b id="sumTotal">—</b></div>
+    </div>
+
+    <div class="ctas">
+      <a class="btn btn-wa" id="waBtn" href="https://wa.me/212638710661" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+        <span id="waBtnLabel">تواصل معنا في الواتساب</span>
+      </a>
+      <a class="btn btn-orange" href="index.html#reviews">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.9 6.26 6.6.57-5 4.36 1.5 6.45L12 16.9 5.99 19.64 7.5 13.19 2.5 9.83l6.6-.57z"/></svg>
+        قيّم طلبيتك بعد التسليم
+      </a>
+      <a class="btn btn-ghost" href="index.html">الرجوع للصفحة الرئيسية</a>
+    </div>
+
+    <p class="fallback-note" id="fallbackNote" hidden>
+      إذا ما تحفظش الطلب أوتوماتيكياً، صيفطو لينا بالضغط على زر الواتساب الفوق — غادي تلقى تفاصيل الطلبية جاهزة فالرسالة.
+    </p>
+  </section>
+
+  <section class="next-steps">
+    <h2>شنو غادي يوقع <span class="hl">من دابا؟</span></h2>
+    <div class="steps-grid">
+      <div class="step-card">
+        <span class="step-num">1</span>
+        <div class="step-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></div>
+        <h3>نعيطو ليك للتأكيد</h3>
+        <p>كنتواصلو معاك فالرقم اللي عطيتي باش نأكدو الطلبية والعنوان قبل الإرسال.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">2</span>
+        <div class="step-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 8h-3V4H3c-1.1 0-2 .9-2 2v11h2c0 1.66 1.34 3 3 3s3-1.34 3-3h6c0 1.66 1.34 3 3 3s3-1.34 3-3h2v-5l-3-4zM6 18.5c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5zm13.5-9l1.96 2.5H17V9.5h2.5zm-1.5 9c-.83 0-1.5-.67-1.5-1.5s.67-1.5 1.5-1.5 1.5.67 1.5 1.5-.67 1.5-1.5 1.5z"/></svg></div>
+        <h3>كنجهزو ونصيفطو</h3>
+        <p>توصيل لباب الدار أو المحل، لجميع المدن المغربية.</p>
+      </div>
+      <div class="step-card">
+        <span class="step-num">3</span>
+        <div class="step-ico"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M21 7.28V5c0-1.1-.9-2-2-2H5c-1.11 0-2 .9-2 2v14c0 1.1.89 2 2 2h14c1.1 0 2-.9 2-2v-2.28c.59-.35 1-1.02 1-1.72V9c0-.7-.41-1.37-1-1.72zM20 9v6h-1.5v-2c0-.55-.45-1-1-1H5c-.55 0-1 .45-1 1v2H5V9h14zM5 19v-3h14v3H5z"/></svg></div>
+        <h3>الدفع عند الاستلام</h3>
+        <p>خلص غير ملي توصلك الطلبية وتشوفها بعينيك — بلا دفع مسبق.</p>
+      </div>
+    </div>
+
+    <div class="trust-strip">
+      <span><i>✓</i> الدفع عند الاستلام</span>
+      <span><i>✓</i> توصيل لجميع المدن المغربية</span>
+      <span><i>✓</i> منتج معدني متين ضد الصدى</span>
+      <span><i>✓</i> تواصل معنا فالواتساب 7/7</span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div>INUXLUX © 2026 — كاش السخان المعدني الأصلي</div>
+  <div>واتساب / هاتف: <a href="tel:+212638710661" dir="ltr">0638710661</a> · <a href="https://inuxlux.shop/">inuxlux.shop</a></div>
+</footer>
+
+<script>
+(function(){
+  var CFG = window.SITE_CONFIG || {};
+  var DEF_WA = 'https://wa.me/' + (CFG.whatsappNumber || '212638710661');
+  var data = null;
+  try { data = JSON.parse(sessionStorage.getItem('inuxlux_last_order') || 'null'); } catch(e){ data = null; }
+  var params = new URLSearchParams(location.search);
+  var orderId = (data && data.order_id) || params.get('order_id') || '';
+  var totalParam = params.get('total') || '';
+
+  function $(id){ return document.getElementById(id); }
+  function fmt(n){ return Number(n || 0).toLocaleString('en-US'); }
+  function showRow(id, show){ var el = $(id); if(el) el.style.display = show ? 'flex' : 'none'; }
+  function materialAr(m){
+    if(m === 'galvanise') return 'غالفانيزي';
+    if(m === 'inox') return 'إينوكس';
+    return m || '';
+  }
+
+  var stored = data ? !!data.stored : null;
+  var total = (data && data.total) ? data.total : (totalParam ? Number(totalParam) : 0);
+
+  if(data){
+    var badge = $('statusBadge'), title = $('thanksTitle'), text = $('thanksText');
+    if(stored){
+      badge.textContent = '✓ تم استلام الطلب وحفظه بنجاح';
+      title.innerHTML = 'شكراً ليك! <span class="hl">توصلنا بطلبك</span>';
+      text.innerHTML = 'غادي نعيطو ليك' + (data.phone ? ' على الرقم <b dir="ltr">' + data.phone + '</b>' : '') + ' فأقرب وقت باش نأكدو الطلب قبل الإرسال. <b>الدفع عند الاستلام</b> — خلص غير ملي توصلك الطلبية.';
+      $('waBtnLabel').textContent = 'تواصل معنا في الواتساب';
+    } else {
+      badge.textContent = 'خطوة أخيرة واحدة ⏳';
+      badge.classList.add('warn');
+      title.innerHTML = 'شكراً ليك! <span class="hl">طلبك جاهز للإرسال</span>';
+      text.innerHTML = 'جهزنا ليك الطلب — أكمل الإرسال فالواتساب بالضغط على الزر الخضر لتحت، وغادي يوصلو تفاصيل طلبيتك مباشرة.';
+      $('waBtnLabel').textContent = 'إرسال الطلب في الواتساب';
+      $('fallbackNote').hidden = false;
+    }
+    if(data.waUrl) $('waBtn').href = data.waUrl;
+
+    var product = '';
+    if(data.material || data.size_liters) product = (materialAr(data.material) + ' ' + (data.size_liters || '') + ' لتر').trim();
+    $('sumProduct').textContent = product || '—';
+    showRow('rowProduct', !!product);
+    $('sumQty').textContent = data.quantity ? (data.quantity + ' قطعة') : '—';
+    showRow('rowQty', !!data.quantity);
+    $('sumCity').textContent = data.city || '—';
+    showRow('rowCity', !!data.city);
+    if(data.phone){ $('sumPhone').textContent = data.phone; showRow('rowPhone', true); }
+    if(Number(data.discount) > 0){ $('sumDiscount').textContent = '− ' + fmt(data.discount) + ' درهم'; showRow('rowDiscount', true); }
+    if(Number(data.delivery_adjustment) !== 0){
+      var adj = Number(data.delivery_adjustment);
+      $('sumAdj').textContent = (adj > 0 ? '+ ' : '− ') + fmt(Math.abs(adj)) + ' درهم';
+      showRow('rowAdj', true);
+    }
+  } else {
+    /* زيارة مباشرة بلا طلبية محفوظة */
+    $('statusBadge').textContent = 'شكراً على ثقتك في INUXLUX';
+    $('thanksTitle').innerHTML = 'شكراً ليك! <span class="hl">مرحباً بيك</span>';
+    $('thanksText').innerHTML = 'هنا غادي تبان ليك تفاصيل الطلبية ديالك مباشرة بعد ما تقدّمها فالصفحة الرئيسية. <b>الدفع عند الاستلام</b> دائماً.';
+    showRow('rowProduct', false); showRow('rowQty', false); showRow('rowCity', false);
+  }
+
+  if(orderId){
+    $('orderIdVal').textContent = orderId;
+  } else {
+    $('orderIdBox').style.display = 'none';
+  }
+  if(total){
+    $('sumTotal').textContent = fmt(total) + ' درهم';
+    showRow('rowTotal', true);
+  } else if(!data){
+    showRow('rowTotal', false);
+  }
+
+  /* نسخ رقم الطلب */
+  var copyBtn = $('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    if(!orderId) return;
+    function done(){
+      copyBtn.textContent = 'تم النسخ ✓';
+      copyBtn.classList.add('copied');
+      setTimeout(function(){ copyBtn.textContent = 'نسخ الرقم'; copyBtn.classList.remove('copied'); }, 2200);
+    }
+    function fallbackCopy(){
+      try{
+        var ta = document.createElement('textarea');
+        ta.value = orderId; ta.style.position = 'fixed'; ta.style.opacity = '0';
+        document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); ta.remove();
+      }catch(e){}
+      done();
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(orderId).then(done, fallbackCopy);
+    } else { fallbackCopy(); }
+  });
+
+  /* تتبع */
+  if(typeof window.gtag === 'function'){
+    window.gtag('event', 'thank_you_view', { value: Number(total) || 0, currency: 'MAD', stored: data ? (stored ? 'yes' : 'no') : 'unknown' });
+  }
+
+  /* Meta Pixel — Purchase مرة واحدة لكل طلبية محفوظة فعلياً فـ الشيت (stored=true فقط).
+     الطلبات غير المحفوظة (fallback واتساب) كتتحسب Lead فـ الصفحة الرئيسية، ماشي Purchase.
+     eventID = رقم الطلب باش مايتكررش الحدث عند التحديث أو مستقبلاً مع CAPI. */
+  if(orderId && data && stored && typeof window.fbq === 'function'){
+    var fbKey = 'inuxlux_fb_purchase_' + orderId;
+    var alreadyFired = false;
+    try{ alreadyFired = !!sessionStorage.getItem(fbKey); }catch(e){}
+    if(!alreadyFired){
+      var fbMat = (data.material === 'inox') ? 'inox' : 'galvanise';
+      var fbSize = parseInt(data.size_liters, 10) || 5;
+      try{
+        window.fbq('track', 'Purchase', {
+          value: Number(total) || 0,
+          currency: 'MAD',
+          content_ids: ['inuxlux-' + fbMat + '-' + fbSize + 'l'],
+          content_type: 'product',
+          content_name: 'INUXLUX كاش الشوفو — غطاء سخان الماء',
+          num_items: Number(data.quantity) || 1
+        }, { eventID: orderId });
+        sessionStorage.setItem(fbKey, '1');
+      }catch(e){}
+    }
+  }
+  $('waBtn').addEventListener('click', function(){
+    if(typeof window.gtag === 'function') window.gtag('event', 'click_whatsapp', { page: 'thank_you' });
+    if(typeof window.fbq === 'function') window.fbq('track', 'Contact', {});
+  });
+})();
+</script>
+</body>
+</html>
